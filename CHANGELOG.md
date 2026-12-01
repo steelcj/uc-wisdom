@@ -6,6 +6,18 @@ Write entries in the Unreleased section below as work happens. `scripts/cut-rele
 
 ## [Unreleased]
 
+### Moved en/docs to lang/en/docs
+
+### Migrated content 
+
+	modified:   CHANGELOG.md
+	deleted:    lang/en/docs/do-one-thing-well.md
+	deleted:    lang/en/docs/make-it-work-make-it-right-make-it-fast.md
+	renamed:    en/docs/do-one-thing-well.md -> lang/en/docs/technical/do-one-thing-well.md
+	renamed:    lang/en/docs/from-raw-node-to-infrastructure-role.md -> lang/en/docs/technical/from-raw-node-to-infrastructure-role.md
+	renamed:    en/docs/make-it-work-make-it-right-make-it-fast.md -> lang/en/docs/technical/make-it-work-make-it-right-make-it-fast.md
+	renamed:    en/docs/the-unix-way.md -> lang/en/docs/technical/the-unix-way.md
+	deleted:    lang/en/docs/the-unix-way.md
 
 ### Added
 
