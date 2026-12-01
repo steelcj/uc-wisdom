@@ -16,6 +16,8 @@ uc:audience: [human, artificial-intelligence]
 
 UC Wisdom is a Universal Cake initiative to preserve, organize, evaluate, connect and share knowledge, principles, experience and lessons learned in support of understanding, contextual judgment and responsible action. Wisdom is the aspiration of the collection, not a guarantee of the correctness of its contents.
 
+This was created in part to guide developers and AI assistants as AI tends to push developers towards the creation of many verification gates before products are working. The make it work, make it right and make it fast can be helpful in getting things working (proving designs can work) before getting into all the nitty gritty required to make things "right" or optimising for speed.
+
 <a id="navigation"></a>
 ## Navigation
 
@@ -25,9 +27,8 @@ flowchart TD
     L --> E[en/]
     L -.-> F[fr/ future]
     E --> D[docs/]
-    E --> C[content/]
     D --> B[Foundational framework]
-    C --> T[Technical wisdom]
+    D --> T[Technical wisdom]
     T --> A[Ansible knowledge base]
     classDef root fill:#334155,stroke:#1e293b,color:#ffffff
     classDef language fill:#dbeafe,stroke:#1d4ed8,color:#172554
@@ -65,9 +66,8 @@ uc-wisdom/
 ├── README.md
 └── lang/
     └── en/
-        ├── docs/
-        │   └── uc-wisdom-foundation-v0.1.0.md
-        └── content/
+        └── docs/
+            └── uc-wisdom-foundation-v0.1.0.md
             └── technical/
                 └── ansible/
                     ├── README.md
