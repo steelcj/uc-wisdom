@@ -5,3 +5,9 @@ All notable changes to this repository are recorded here, in the format of [Keep
 Write entries in the Unreleased section below as work happens. `scripts/cut-release.py` turns that section into a dated version section when a release is cut.
 
 ## [Unreleased]
+
+### Added
+
+- `en/docs/do-one-thing-well.md`, version 0.1.0: Doug McIlroy's four maxims from the foreword to the Bell System Technical Journal's 1978 Unix issue, and the later three-line summary.
+- `en/docs/the-unix-way.md`, version 0.1.0: Eric Raymond's rules of the Unix philosophy, the Rule of Least Power from the W3C's Technical Architecture Group, and how uc-controller's layered convergence follows them.
+- `en/docs/make-it-work-make-it-right-make-it-fast.md`, version 0.1.0: the three passes, why the order matters, how they apply to uc-controller's layers, and the trap in the second pass.
