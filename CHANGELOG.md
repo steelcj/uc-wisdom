@@ -6,6 +6,10 @@ Write entries in the Unreleased section below as work happens. `scripts/cut-rele
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-03
+
+### Added additional markdown references
+
 ### Adjusted README.me to reflect new lang dir
 
 ## [0.1.0] - 2026-12-01
