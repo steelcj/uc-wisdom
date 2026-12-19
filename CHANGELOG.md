@@ -6,6 +6,8 @@ Write entries in the Unreleased section below as work happens. `scripts/cut-rele
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-18
+
 ### Added
 
 	new file:   lang/en/docs/references/post-quantum-ssh/cross-platform-post-quantum-ssh-v0.1.0.md
