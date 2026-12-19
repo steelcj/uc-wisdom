@@ -6,6 +6,12 @@ Write entries in the Unreleased section below as work happens. `scripts/cut-rele
 
 ## [Unreleased]
 
+### Added
+
+	new file:   lang/en/docs/references/post-quantum-ssh/cross-platform-post-quantum-ssh-v0.1.0.md
+	new file:   lang/en/docs/references/post-quantum-ssh/post-quantum-ssh-key-pairs-v0.1.0.md
+	new file:   lang/en/docs/technical/ansible/raw-node-minimum-wisdom-v0.1.3.md
+
 ## [0.1.1] - 2026-12-03
 
 ### Added additional markdown references
